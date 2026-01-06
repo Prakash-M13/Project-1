@@ -1,0 +1,21 @@
+.App {
+  text-align: center;
+}
+
+/*1,cra -create-react-app 
+npx create-react-app "filename"
+
+2,jsx
+
+3,Components(Functional Components)
+
+4,Props
+.1,simple programe
+.2,multiple props
+.3,passing objects in props
+.4,Destucturing Props
+.5,Props.children
+.6,Passing Props
+.7,Conditional rendering
+.8,Spred Operators
+*/
